@@ -1,106 +1,170 @@
-<br>
-
-<p align="center">
-  <img src="./Blacktocat_single_1.png" width="350" alt="Blacktocats #131">
+ <p align="center">
+  <img src="./Blacktocat_single_1.png" width="300" alt="Blacktocats #131">
 </p>
 
-<h1 align="center">Olá! Eu sou o Carlos Eduardo 👋🏾</h1>
+<h1 align="center">Olá! Eu sou Carlos Eduardo 👋🏾</h1>
+
+<h3 align="center">
+  Desenvolvedor de Software | Full-Stack | Mobile | Backend
+</h3>
 
 <p align="center">
-  Desenvolvedor Full-Stack em formação | Entusiasta de IA aplicada  
+  Transformando ideias e necessidades reais em soluções tecnológicas.
 </p>
 
-<br>
+<p align="center">
+  <a href="mailto:carlos.crdzmrqs@gmail.com">Email</a> •
+  <a href="https://www.linkedin.com/in/carlos-eduardo-cardozo-marques-179452380">LinkedIn</a> •
+  <a href="https://github.com/CarlosMarquesSI">GitHub</a>
+</p>
+
+---
 
 ## 🚀 Sobre mim
 
-Sou estudante de **Sistemas de Informação (UFMS)** e **Técnico em Informática (IFMS - concluído)**.  
-Atualmente desenvolvo projetos reais envolvendo:
+Sou estudante de **Sistemas de Informação na UFMS** e **Técnico em Informática pelo IFMS (concluído)**.
 
-- Python, Django e APIs REST  
-- React e React Native  
-- Sistemas IoT com ESP8266  
-- Processamento de dados e conceitos básicos de IA  
+Sou desenvolvedor de software interessado em transformar necessidades reais em soluções tecnológicas funcionais, combinando desenvolvimento backend, aplicações mobile, integração de sistemas e automação.
 
-Busco oportunidades para aprender, colaborar e construir tecnologia com propósito.
+Tenho experiência prática no desenvolvimento de projetos acadêmicos e soluções para negócios, incluindo um sistema de gestão comercial com aplicativo Android e backend próprio.
 
-<br>
+Atualmente, meus principais interesses são:
 
-## 🧠 Habilidades Técnicas
-
-### 💻 Linguagens
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,php,ts,java,cs,c,html,css" />
-</p>
-
-### ⚙️ Frameworks e Ferramentas
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=django,nodejs,react,laravel,git,github,linux,arduino" />
-</p>
-
-### 🤖 IA e Dados
-- Noções de visão computacional  
-- Manipulação de dados em Python  
-- Interesse em LLMs e IA aplicada a produtos  
-
-### 🏗️ Infra & Arquitetura
-- Modelagem de APIs REST  
-- Padrões de projeto básicos  
-- Integração hardware/software  
-- IoT com WebSockets  
-
-<br>
-
-## 🌟 Projetos em Destaque
-
-### 🔍 **Biotreasure – Plataforma com Visão Computacional**
-Participei do desenvolvimento inicial de uma plataforma que detecta animais em imagens usando IA.  
-**Tecnologias:** Python, Django, JS  
-**Aprendizados:** organização de dados, pipeline básico de IA, integração API + frontend.
+- Desenvolvimento de sistemas Full-Stack.
+- Aplicações mobile com Flutter e Dart.
+- Desenvolvimento backend com Python, Django e APIs REST.
+- Arquitetura de software, segurança e autenticação.
+- Bancos de dados e integridade das informações.
+- Testes automatizados e qualidade de software.
+- Inteligência Artificial aplicada e IoT.
 
 ---
 
-### 🐟 **Aquasense – Sistema IoT de Alimentação Automática**
-Sistema completo para tanques: sensores, automação, mobile e backend em tempo real.  
-**Tecnologias:** ESP8266, Arduino, Django, React Native  
-**Aprendizados:** arquitetura IoT, protocolos, UX e comunicação hardware–software.
+## 🛠️ Habilidades técnicas
+
+### 💻 Linguagens de programação
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,js,php,ts,java,cs,c,html,css,dart" />
+</p>
+
+### ⚙️ Frameworks e ferramentas
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=django,nodejs,react,laravel,flutter,git,github,linux,arduino" />
+</p>
+
+### 🗄️ Backend e bancos de dados
+
+- Django REST Framework
+- SQLite
+- Desenvolvimento e integração de APIs REST
+- Autenticação JWT e controle de acesso
+- Modelagem de dados e regras de negócio
+
+### 🧪 Engenharia de software
+
+- Testes automatizados
+- Versionamento de código com Git
+- Integração de sistemas
+- Documentação técnica
+- Arquitetura de aplicações
+- Depuração e resolução de problemas
+
+### 🤖 Inteligência Artificial, dados e IoT
+
+- Processamento de dados com Python
+- Fundamentos de visão computacional
+- Interesse em LLMs e IA aplicada
+- ESP8266 e Arduino
+- WebSockets e integração entre hardware e software
 
 ---
 
-### 📊 **Dashboard Mobile para Sensores**
-App para visualização de dados ambientais em tempo real, com gráficos dinâmicos.  
-**Tecnologias:** React Native, Django, InfluxDB.
+## 🌟 Projetos em destaque
 
-<br>
+### 📊 Bazar Legui Manager — Sistema de Gestão Comercial
 
-## 🎯 Interesses
+Sistema de gestão comercial desenvolvido para apoiar operações reais de negócio.
 
-- Inteligência Artificial aplicada  
-- Desenvolvimento Full-Stack  
-- Automação e IoT  
-- Arquitetura de software  
-- Aplicações web modernas  
+**Principais funcionalidades:**
+- Gestão de estoque e produtos.
+- Controle de vendas e histórico de operações.
+- Relatórios e indicadores financeiros.
+- Suporte a múltiplas moedas.
+- Autenticação e permissões por perfil de usuário.
+- Geração de recibos em PDF e integração com impressoras térmicas.
+- Aplicativo Android integrado a uma API própria.
 
-<br>
+**Tecnologias:** Flutter, Dart, Python, Django, Django REST Framework e SQLite.
 
-## 🤝 Soft Skills
+*Projeto de desenvolvimento de software aplicado a um fluxo comercial real.*
 
-- Aprendizado rápido  
-- Proatividade  
-- Trabalho em equipe  
-- Comunicação clara  
-- Resolução de problemas  
+### 🔍 Biotreasure — Plataforma de Visão Computacional
 
-<br>
+Participei do desenvolvimento inicial de uma plataforma que utiliza visão computacional para detectar animais em imagens.
 
-## 📬 Contato
+**Tecnologias:** Python, Django e JavaScript.
+
+**Aprendizados:** organização de dados, fundamentos de inteligência artificial e integração entre API e frontend.
+
+### 🐟 Aquasense — Sistema IoT de Alimentação Automática
+
+Sistema de automação para tanques, integrando sensores, alimentação automática, aplicativo mobile e backend em tempo real.
+
+**Tecnologias:** ESP8266, Arduino, Django e React Native.
+
+**Aprendizados:** arquitetura IoT, comunicação entre dispositivos, protocolos e integração entre hardware e software.
+
+### 📈 Dashboard Mobile para Sensores Ambientais
+
+Aplicativo mobile para visualização de dados ambientais em tempo real, com gráficos dinâmicos.
+
+**Tecnologias:** React Native, Django e InfluxDB.
+
+---
+
+## 🎯 Áreas de interesse
+
+- Desenvolvimento Full-Stack
+- Desenvolvimento Mobile
+- Engenharia Backend
+- Inteligência Artificial
+- Arquitetura de Software
+- IoT e Automação
+- Tecnologia aplicada a negócios
+
+---
+
+## 🤝 Competências pessoais
+
+- Aprendizado contínuo
+- Proatividade
+- Trabalho em equipe
+- Comunicação
+- Resolução de problemas
+- Organização e responsabilidade
+
+---
+
+## 📬 Entre em contato
 
 <p align="left">
-  <a href="mailto:carlos.crdzmrqs@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
-  <a href="https://github.com/CarlosMarquesSI"><img src="https://skillicons.dev/icons?i=github" /></a>
-  <a href="https://www.linkedin.com/in/carlos-eduardo-cardozo-marques-179452380"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
+  <a href="mailto:carlos.crdzmrqs@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" />
+  </a>
+  <a href="https://github.com/CarlosMarquesSI">
+    <img src="https://skillicons.dev/icons?i=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/carlos-eduardo-cardozo-marques-179452380">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
 </p>
 
-<br>
+Estou aberto a oportunidades profissionais, parcerias e projetos freelance de desenvolvimento de software.
 
-<p align="center">✨ Representatividade importa — construindo tecnologia com orgulho ✨</p>
+---
+
+<p align="center">
+  ✨ Representatividade importa — construindo tecnologia com orgulho. ✨
+</p>
