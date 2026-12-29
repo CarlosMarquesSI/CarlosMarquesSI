@@ -165,6 +165,4 @@ Estou aberto a oportunidades profissionais, parcerias e projetos freelance de de
 
 ---
 
-<p align="center">
-  ✨ Representatividade importa — construindo tecnologia com orgulho. ✨
-</p>
+
